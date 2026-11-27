@@ -39,7 +39,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 ## Latest
 
-- **BeamDrop 1.5.2** (27 November 2026): high-contrast Light/Dark polish, parallelized pruning, smooth modal controls, and full developer/legal disclosures.
+- **BeamDrop 1.5.3** (27 November 2026): fixed Transfers Clear History for aborted downloads, Desktop interactive E2E tests, and smoother view/modal transitions.
 - **TextRepairo 0.2** (13 November 2026): a real progress bar, eleven writing styles with three formality levels, and a history of your last 100 results. 0.2.1 followed the same day with security fixes.
 - **kinoz 0.2.1** (13 November 2026): a Privacy page, controls that fade while a video plays, and better macOS and Linux support.
 - **Kanvaz 9.8.6** (13 November 2026): cut cards with Ctrl+X, and a plain zip of the Windows app.
@@ -50,7 +50,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 | Project | What it is | License and status |
 |---|---|---|
-| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 64 GB wireless video &amp; file transfer between PC and up to 64 phones over local Wi-Fi or USB tethering, with no phone app to install | GPL-3.0. Version 1.5.2 |
+| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 64 GB wireless video &amp; file transfer between PC and up to 64 phones over local Wi-Fi or USB tethering, with no phone app to install | GPL-3.0. Version 1.5.3 |
 | [Kanvaz Mini](https://github.com/p4inz-code/kanvaz-mini) | The quick version of Kanvaz: a small always-on-top reference window | MIT. Version 0.2 |
 | [MINK](https://github.com/p4inz-code/mink) | A general-purpose programming language written in Rust | Apache-2.0. In active development, next release in about a month. Windows x64 for now |
 | [PURSUE OS](https://github.com/p4inz-code/pursue-os) | An operating system for OSINT and digital investigations | Apache-2.0. V1 beta, in testing |
