@@ -10,7 +10,7 @@
   <a href="https://github.com/p4inz-code/TextRepairo/releases/latest"><img src="https://img.shields.io/github/v/release/p4inz-code/TextRepairo?style=flat-square&labelColor=24211f&color=be3a26&label=TextRepairo" alt="TextRepairo release"></a>
 </p>
 
-I'm Atharva, a solo developer and 3D artist in Navi Mumbai. I build desktop tools, two operating systems, a programming language and a game. Most of it runs on your own computer and works offline.
+I'm Atharva, a solo developer and 3D artist in Navi Mumbai. I build desktop tools, two operating systems, a programming language, a game and, at the very start, a browser. Most of it runs on your own computer and works offline.
 
 I usually make free, open source software. A few of my apps are paid or closed source, and each project below says which. Start with these three, which are free and open source.
 
@@ -39,11 +39,14 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 ## Latest
 
-- **BeamDrop 1.5.3** (27 November 2026): fixed Transfers Clear History for aborted downloads, Desktop interactive E2E tests, and smoother view/modal transitions.
-- **TextRepairo 0.2** (13 November 2026): a real progress bar, eleven writing styles with three formality levels, and a history of your last 100 results. 0.2.1 followed the same day with security fixes.
-- **kinoz 0.2.1** (13 November 2026): a Privacy page, controls that fade while a video plays, and better macOS and Linux support.
-- **Kanvaz 9.8.6** (13 November 2026): cut cards with Ctrl+X, and a plain zip of the Windows app.
-- **DownloadForge Pro 1.3.1** (13 November 2026): resolvers for Poly Haven, Sketchfab, CGTrader and TurboSquid.
+- **VelvetGlass 1.5.0** (3 December 2026): a theme builder with 15 palettes, plus new Gamer HUD and Scrapbook looks for the Chrome new tab.
+- **Kanvaz 9.8.8** (2 December 2026): grid lines stay off after Scratch Board, official plugins install again, the auto-hide toolbar reveals on a normal hover, and a `?` button opens the shortcuts screen.
+- **BeamDrop 1.5.3** and **DownloadForge Pro 1.3.3** (27 November 2026): BeamDrop fixed Clear History for aborted downloads. DownloadForge Pro fixed 3D model export, large downloads and DASH streams.
+- **Repose 1.0.0** (27 November 2026): an airgapped, offline vault with no network calls. GPL-3.0.
+- **MINK 1.0.5** (22 November 2026): `.mink` files get an icon and right-click entries, setup is a real window, and editors get a language server.
+- **Project Ascent 0.18.0** (18 November 2026): the game now updates itself.
+- **kinoz 0.4.0** (15 November 2026): new Intel Mac and ARM Linux builds.
+- **TextRepairo 0.2.1** (13 November 2026): security fixes after 0.2, which added a progress bar, eleven writing styles and a history of your last 100 results.
 - **Kanvaz Mini 0.2.0** (10 November 2026): a palette tool, composition guides and PNG export.
 
 ## More from the lab
@@ -51,11 +54,12 @@ Paste messy text in any language and get clear, natural English back. A small AI
 | Project | What it is | License and status |
 |---|---|---|
 | [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 64 GB wireless video &amp; file transfer between PC and up to 64 phones over local Wi-Fi or USB tethering, with no phone app to install | GPL-3.0. Version 1.5.3 |
-| [Kanvaz Mini](https://github.com/p4inz-code/kanvaz-mini) | The quick version of Kanvaz: a small always-on-top reference window | MIT. Version 0.2 |
-| [MINK](https://github.com/p4inz-code/mink) | A general-purpose programming language written in Rust | Apache-2.0. In active development, next release in about a month. Windows x64 for now |
+| [Kanvaz Mini](https://github.com/p4inz-code/kanvaz-mini) | The quick version of Kanvaz: a small always-on-top reference window | MIT. Version 0.2.0 |
+| [MINK](https://github.com/p4inz-code/mink) | A general-purpose programming language written in Rust | Apache-2.0. Version 1.0.5. Windows 10 and later, 64-bit |
 | [PURSUE OS](https://github.com/p4inz-code/pursue-os) | An operating system for OSINT and digital investigations | Apache-2.0. V1 beta, in testing |
-| [Project Ascent](https://github.com/p4inz-code/project-ascent) | An offline 2D precision platformer with 25 levels | The source is not licensed for reuse. Being redesigned: the mechanics stay, the interface is being reworked |
-| [outlinedesk](https://github.com/p4inz-code/outlinedesk) | An offline production planner for animation, VFX and game studios | Commercial, with a free trial. The source is private and this repo holds downloads and guides. In private beta |
+| [Painz Browser](https://github.com/p4inz-code/painz-browser) | A privacy-first, accessible Firefox ESR fork with no telemetry, tracker blocking and an optional Tor window | GPLv3. Very early: the repo holds the plan and the build pipeline, and there is no download yet |
+| [Project Ascent](https://github.com/p4inz-code/project-ascent) | A free 2D precision platformer with 40 levels in 8 acts. You can play it in your browser on [itch.io](https://p4inz-code.itch.io/project-ascent) | GPL-3.0. Version 0.18.0 |
+| [outlinedesk](https://github.com/p4inz-code/outlinedesk) | An offline production planner for animation, VFX and game studios | Commercial, with a free trial. The source is private and this repo holds downloads and guides. Version 1.6.0, release candidate |
 
 <details>
 <summary>Smaller tools and long-term projects</summary>
@@ -65,11 +69,13 @@ Paste messy text in any language and get clear, natural English back. A small AI
 | Project | What it is | License and status |
 |---|---|---|
 | [Nexus](https://github.com/p4inz-code/nexus-desktop) | An encrypted desktop vault for Windows, with no cloud | Proprietary. Free during the public beta, with a licence key |
-| [Ropework](https://github.com/p4inz-code/ropework) | A desktop client for Perforce Helix Core | Uses a licence. The repo holds downloads and guides |
+| [Ropework](https://github.com/p4inz-code/ropework) | A desktop client for Perforce Helix Core | Uses a licence. The repo holds downloads and guides. Version 0.27.0, beta |
 | [VERIS](https://github.com/p4inz-code/veris) | An offline static security analyzer that explains what it finds | All rights reserved. Maintenance only |
-| [Crossport](https://github.com/p4inz-code/Crossport) | File transfer that shows the plan before anything moves | Apache-2.0. Windows |
+| [Crossport](https://github.com/p4inz-code/Crossport) | File transfer that shows the plan before anything moves | Apache-2.0. Windows. Version 1.1.2 |
+| [VelvetGlass](https://github.com/p4inz-code/velvetglass) | A frosted custom new tab, theme builder and live privacy shield for Chrome and Chromium | GPLv3. Version 1.5.0 |
+| [Repose](https://github.com/p4inz-code/repose-vault) | An airgapped, memory-hard desktop vault with no telemetry and no network calls | GPL-3.0. Version 1.0.0 |
 | [Glint](https://github.com/p4inz-code/Glint) | A Windows tray utility for display brightness and audio volume | MIT |
-| [DownloadForge Pro](https://github.com/p4inz-code/downloadforge-pro) | A video downloader and stream recorder extension for Chromium | See the repo for terms |
+| [DownloadForge Pro](https://github.com/p4inz-code/downloadforge-pro) | A video downloader and stream recorder extension for Chromium | See the repo for terms. Version 1.3.3 |
 | [Mission OS](https://github.com/p4inz-code/mission-os) | A privacy-first, USB-first Linux on Debian Stable | GPL-3.0 |
 | [Obscura](https://github.com/p4inz-code/obscura) | A Luau source protection toolkit | MIT |
 | [repo-map](https://github.com/p4inz-code/repo-map) | Architecture overviews for any code repository | MIT |
