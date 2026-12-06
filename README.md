@@ -39,7 +39,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 ## Latest
 
-- **BeamDrop 2.0.1** (6 December 2026): Custom 4-step dark Windows installer (`BeamDrop Setup 2.0.1.exe`), **256 GB** file cap, **128-device** Room Mode, **Auto-Beam Watch Folder**, **Wi-Fi Join QR**, Explorer **"Send with BeamDrop"**, Mobile **Download All (.ZIP)**, and 30s promo video.
+- **BeamDrop 2.0.2** (6 December 2026): Multi-tier auto-updater fallback, **Hide IP** privacy mode, grouped Settings (`defaultShareLayout`, `deviceName`, `minimizeToTray`, `notifyOnComplete`, Reset Defaults), and Option B 4-step dark Windows installer (`BeamDrop Setup 2.0.2.exe`).
 - **VelvetGlass 1.5.0** (3 December 2026): a theme builder with 15 palettes, plus new Gamer HUD and Scrapbook looks for the Chrome new tab.
 - **Kanvaz 9.8.8** (2 December 2026): grid lines stay off after Scratch Board, official plugins install again, the auto-hide toolbar reveals on a normal hover, and a `?` button opens the shortcuts screen.
 - **BeamDrop 1.5.3** and **DownloadForge Pro 1.3.3** (27 November 2026): BeamDrop fixed Clear History for aborted downloads. DownloadForge Pro fixed 3D model export, large downloads and DASH streams.
@@ -54,7 +54,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 | Project | What it is | License and status |
 |---|---|---|
-| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 256 GB wireless video &amp; file transfer between PC and up to 128 phones over local Wi-Fi or USB tethering, with Auto-Beam Watch Folder, Wi-Fi Join QR, and no phone app to install | GPL-3.0. Version 2.0.1 |
+| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 256 GB wireless video &amp; file transfer between PC and up to 128 phones over local Wi-Fi or USB tethering, with Auto-Beam Watch Folder, Wi-Fi Join QR, and no phone app to install | GPL-3.0. Version 2.0.2 |
 | [Kanvaz Mini](https://github.com/p4inz-code/kanvaz-mini) | The quick version of Kanvaz: a small always-on-top reference window | MIT. Version 0.2.0 |
 | [MINK](https://github.com/p4inz-code/mink) | A general-purpose programming language written in Rust | Apache-2.0. Version 1.0.5. Windows 10 and later, 64-bit |
 | [PURSUE OS](https://github.com/p4inz-code/pursue-os) | An operating system for OSINT and digital investigations | Apache-2.0. V1 beta, in testing |
