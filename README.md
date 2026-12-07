@@ -19,7 +19,7 @@ I usually make free, open source software. A few of my apps are paid or closed s
 <td width="33%" valign="top">
 <a href="https://github.com/p4inz-code/kanvaz"><img src="https://raw.githubusercontent.com/p4inz-code/kanvaz/main/assets/readme/wall.jpg" alt="Kanvaz boards pinned up like prints on a reference wall" width="100%"></a>
 <h3>Kanvaz</h3>
-A free reference board for VFX, 3D and concept artists. Drop in images, video, 3D models, PDFs and notes, link them in Map View, and keep it all on your machine. No account, no cloud. MIT licensed.<br><br>
+A free reference board for VFX, 3D and concept artists. Drop in images, video, 3D models, PDFs and notes, link them in Map View, import your PureRef boards, and keep it all on your machine. No account, no cloud. MIT licensed.<br><br>
 <a href="https://github.com/p4inz-code/kanvaz/releases/latest">Download</a> · <a href="https://p4inz-code.github.io/kanvaz/guide/">Guide</a>
 </td>
 <td width="33%" valign="top">
@@ -39,6 +39,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 ## Latest
 
+- **Kanvaz 9.9.2** (7 December 2026): a small Home window, rich text notes, cards that rotate from their corners, a high contrast mode, and PureRef 2.x boards that import with every picture, its name and its place.
 - **BeamDrop 2.0.2** (6 December 2026): Multi-tier auto-updater fallback, **Hide IP** privacy mode, grouped Settings (`defaultShareLayout`, `deviceName`, `minimizeToTray`, `notifyOnComplete`, Reset Defaults), and Option B 4-step dark Windows installer (`BeamDrop Setup 2.0.2.exe`).
 - **VelvetGlass 1.5.0** (3 December 2026): a theme builder with 15 palettes, plus new Gamer HUD and Scrapbook looks for the Chrome new tab.
 - **Kanvaz 9.8.8** (2 December 2026): grid lines stay off after Scratch Board, official plugins install again, the auto-hide toolbar reveals on a normal hover, and a `?` button opens the shortcuts screen.
