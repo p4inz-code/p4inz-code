@@ -40,7 +40,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 ## Latest
 
 - **Kanvaz 9.9.13** (13 December 2026): rotate and zoom gestures you can rebind, drawings that sit behind cards, arrow starts, pen pressure inside a stroke, and a right-click menu you can resize.
-- **BeamDrop 4.0.0** (10 December 2026): a Collect mode for receive-only inboxes, presets for gamers, students and developers, and a Docker image for a NAS.
+- **BeamDrop 4.1.2** (18 December 2026): 1 TB file transfers, BeamStream local game/24-emulator/screen streaming with P1-P4 phone controllers, Suite Installer, and auto-updater reliability fixes.
 - **Repose 1.0.8** (6 December 2026): an Uninstall button in Settings that cleans up fully.
 - **kinoz 0.5.0** (5 December 2026): a setup that never half-installs, and a Doctor that checks your settings make sense.
 - **MINK 1.0.5** (22 November 2026): `.mink` files get an icon and right-click entries, and editors get a language server.
@@ -49,7 +49,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 
 | Project | What it is | License and status |
 |---|---|---|
-| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 256 GB wireless video &amp; file transfer between PC and up to 128 phones over local Wi-Fi or USB tethering, with PC Radar, Two-Way Watch Sync, and no phone app to install | GPL-3.0. Version 4.0.0 |
+| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 1 TB wireless video &amp; file transfer (up to 128 phones) plus BeamStream local game, 24-emulator &amp; screen streaming with P1-P4 phone controllers | GPL-3.0. Version 4.1.2 |
 | [Kanvaz Mini](https://github.com/p4inz-code/kanvaz-mini) | The quick version of Kanvaz: a small always-on-top reference window | MIT. Version 0.2.0 |
 | [MINK](https://github.com/p4inz-code/mink) | A general-purpose programming language written in Rust | Apache-2.0. Version 1.0.5. Windows 10 and later, 64-bit |
 | [PURSUE OS](https://github.com/p4inz-code/pursue-os) | An operating system for OSINT and digital investigations | Apache-2.0. V1 beta, in testing |
