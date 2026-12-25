@@ -5,14 +5,14 @@
 <p align="center">
   <a href="https://github.com/p4inz-code?tab=followers"><img src="https://img.shields.io/github/followers/p4inz-code?style=flat-square&labelColor=24211f&color=be3a26&label=followers" alt="Followers"></a>
   <a href="https://github.com/p4inz-code/kanvaz/releases/latest"><img src="https://img.shields.io/github/v/release/p4inz-code/kanvaz?style=flat-square&labelColor=24211f&color=be3a26&label=Kanvaz" alt="Kanvaz release"></a>
-  <a href="https://github.com/p4inz-code/kanvaz/stargazers"><img src="https://img.shields.io/github/stars/p4inz-code/kanvaz?style=flat-square&labelColor=24211f&color=be3a26&label=Kanvaz%20stars" alt="Kanvaz stars"></a>
-  <a href="https://github.com/p4inz-code/kinoz/releases/latest"><img src="https://img.shields.io/github/v/release/p4inz-code/kinoz?style=flat-square&labelColor=24211f&color=be3a26&label=kinoz" alt="kinoz release"></a>
-  <a href="https://github.com/p4inz-code/TextRepairo/releases/latest"><img src="https://img.shields.io/github/v/release/p4inz-code/TextRepairo?style=flat-square&labelColor=24211f&color=be3a26&label=TextRepairo" alt="TextRepairo release"></a>
+  <a href="https://github.com/p4inz-code/kanvaz"><img src="https://img.shields.io/github/stars/p4inz-code/kanvaz?style=flat-square&labelColor=24211f&color=be3a26&label=Kanvaz%20stars" alt="Kanvaz stars"></a>
+  <a href="https://github.com/p4inz-code/outlinedesk/releases"><img src="https://img.shields.io/github/v/release/p4inz-code/outlinedesk?include_prereleases&style=flat-square&labelColor=24211f&color=be3a26&label=Outlinedesk" alt="Outlinedesk release"></a>
+  <a href="https://github.com/p4inz-code/painz-browser"><img src="https://img.shields.io/badge/Painz%20Browser-in%20development-be3a26?style=flat-square&labelColor=24211f" alt="Painz Browser: in development"></a>
 </p>
 
-I'm Atharva, a solo developer and 3D artist in Navi Mumbai. I build desktop tools, two operating systems, a programming language, a game and, at the very start, a browser. Most of it runs on your own computer and works offline.
+I'm Atharva, a solo developer and 3D artist in Navi Mumbai. I build desktop tools, two operating systems, a programming language, a game and a browser that is still being built. Most of it runs on your own computer and works offline.
 
-I usually make free, open source software. A few of my apps are paid or closed source, and each project below says which. Start with these three, which are free and open source.
+I usually make free, open source software. A few of my apps are paid or closed source, and each project below says which. Start with these three.
 
 <table>
 <tr>
@@ -23,39 +23,39 @@ A free reference board for VFX, 3D and concept artists. Drop in images, video, 3
 <a href="https://github.com/p4inz-code/kanvaz/releases/latest">Download</a> · <a href="https://p4inz-code.github.io/kanvaz/guide/">Guide</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/p4inz-code/kinoz"><img src="https://raw.githubusercontent.com/p4inz-code/kinoz/main/assets/readme/hero.png" alt="kinoz playing a video in the dark theme" width="100%"></a>
-<h3>kinoz</h3>
-One calm window for the videos, music, images and GIFs already on your computer. It plays almost anything without codec packs and asks for no account. Free software under GPLv3.<br><br>
-<a href="https://github.com/p4inz-code/kinoz/releases/latest">Download</a> · <a href="https://github.com/p4inz-code/kinoz">Source</a>
+<a href="https://p4inz-code.github.io/outlinedesk/"><img src="https://raw.githubusercontent.com/p4inz-code/outlinedesk/main/docs/img/hd/graph-dark-1400.jpg" alt="Outlinedesk showing a film plan as linked cards in the dark theme" width="100%"></a>
+<h3>Outlinedesk</h3>
+An offline production planner for animation, VFX and game studios. Say which shot waits for which, and it works out the dates and shows what is late or blocked. Windows and Linux. Paid and closed source, free for 27 days, in beta until 1 January 2027.<br><br>
+<a href="https://p4inz-code.github.io/outlinedesk/download.html">Download</a> · <a href="https://p4inz-code.github.io/outlinedesk/docs.html">Guides</a>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/p4inz-code/TextRepairo"><img src="https://raw.githubusercontent.com/p4inz-code/TextRepairo/main/docs/screenshot-dark.jpg" alt="TextRepairo turning a messy message into clear English" width="100%"></a>
-<h3>TextRepairo</h3>
-Paste messy text in any language and get clear, natural English back. A small AI model runs on your computer, so what you write stays with you. Free software under GPLv3.<br><br>
-<a href="https://github.com/p4inz-code/TextRepairo/releases/latest">Download</a> · <a href="https://github.com/p4inz-code/TextRepairo">Source</a>
+<a href="https://github.com/p4inz-code/painz-browser"><img src="https://raw.githubusercontent.com/p4inz-code/painz-browser/main/assets/readme/hero.png" alt="Design of the Painz Browser start page with a vertical tab sidebar" width="100%"></a>
+<h3>Painz Browser</h3>
+A private, accessible browser built on Firefox ESR, with no telemetry, tracker blocking and an optional Tor window. It is still being built, so there is no download yet. The picture shows the design. Free software under GPLv3.<br><br>
+<a href="https://p4inz-code.github.io/painz-browser/app.html">Try the design</a> · <a href="https://github.com/p4inz-code/painz-browser/blob/main/docs/ROADMAP.md">Roadmap</a>
 </td>
 </tr>
 </table>
 
 ## Latest
 
-- **Kanvaz 9.9.13** (13 December 2026): rotate and zoom gestures you can rebind, drawings that sit behind cards, arrow starts, pen pressure inside a stroke, and a right-click menu you can resize.
-- **BeamDrop 4.2.0** (18 December 2026): 1 TB file transfers, BeamStream local game/30-emulator/screen streaming with P1-P4 phone controllers, Suite Installer, and auto-updater reliability fixes.
-- **Repose 1.0.8** (6 December 2026): an Uninstall button in Settings that cleans up fully.
-- **kinoz 0.5.0** (5 December 2026): a setup that never half-installs, and a Doctor that checks your settings make sense.
+- **Outlinedesk 1.6.3 beta** (24 December 2026): a clearer look, a warning when a shared folder stops answering, and a damaged settings file is replaced by the last good copy.
+- **Kanvaz 9.9.18** (23 December 2026): pan, zoom and box-select gestures you set by pressing them, arrows with three handles, and an Export window for PNG, JPEG, WebP and PDF.
+- **BeamDrop 5.4.0** (20 December 2026): more BeamLock, BeamKVM and BeamGate features have controls in the desktop app, and a saved replay goes from BeamStream to BeamDrop in one click.
+- **kinoz 0.5.1** (13 December 2026): a player left muted starts muted, and pressing M never waits.
 - **MINK 1.0.5** (22 November 2026): `.mink` files get an icon and right-click entries, and editors get a language server.
 
 ## More from the lab
 
 | Project | What it is | License and status |
 |---|---|---|
-| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 1 TB wireless video &amp; file transfer (up to 128 phones) plus BeamStream local game, 30-emulator &amp; screen streaming with P1-P4 phone controllers | GPL-3.0. Version 4.2.0 |
+| [BeamDrop](https://github.com/p4inz-code/beamdrop) | Direct 1 TB wireless video &amp; file transfer (up to 128 phones) plus BeamStream local game, 30-emulator &amp; screen streaming with P1-P4 phone controllers | GPL-3.0. Version 5.4.0 |
+| [kinoz](https://github.com/p4inz-code/kinoz) | One calm window for the videos, music, images and GIFs already on your computer | GPLv3. Version 0.5.1 |
+| [TextRepairo](https://github.com/p4inz-code/TextRepairo) | Turns messy text in any language into clear English with a small AI model on your computer | GPLv3. Version 0.2.1 |
 | [Kanvaz Mini](https://github.com/p4inz-code/kanvaz-mini) | The quick version of Kanvaz: a small always-on-top reference window | MIT. Version 0.2.0 |
 | [MINK](https://github.com/p4inz-code/mink) | A general-purpose programming language written in Rust | Apache-2.0. Version 1.0.5. Windows 10 and later, 64-bit |
 | [PURSUE OS](https://github.com/p4inz-code/pursue-os) | An operating system for OSINT and digital investigations | Apache-2.0. V1 beta, in testing |
-| [Painz Browser](https://github.com/p4inz-code/painz-browser) | A privacy-first, accessible Firefox ESR fork with no telemetry, tracker blocking and an optional Tor window | GPLv3. Very early: the repo holds the plan and the build pipeline, and there is no download yet |
 | [Project Ascent](https://github.com/p4inz-code/project-ascent) | A free 2D precision platformer with 40 levels in 8 acts. You can play it in your browser on [itch.io](https://p4inz-code.itch.io/project-ascent) | GPL-3.0. Version 0.18.0 |
-| [outlinedesk](https://github.com/p4inz-code/outlinedesk) | An offline production planner for animation, VFX and game studios | Commercial, with a free trial. The source is private and this repo holds downloads and guides. Version 1.6.0, release candidate |
 
 <details>
 <summary>Smaller tools and long-term projects</summary>
@@ -68,7 +68,7 @@ Paste messy text in any language and get clear, natural English back. A small AI
 | [Ropework](https://github.com/p4inz-code/ropework) | A desktop client for Perforce Helix Core | Uses a licence. The repo holds downloads and guides. Version 0.27.0, beta |
 | [VERIS](https://github.com/p4inz-code/veris) | An offline static security analyzer that explains what it finds | All rights reserved. Maintenance only |
 | [Crossport](https://github.com/p4inz-code/Crossport) | File transfer that shows the plan before anything moves | Apache-2.0. Windows. Version 1.1.2 |
-| [VelvetGlass](https://github.com/p4inz-code/velvetglass) | A frosted custom new tab, theme builder and live privacy shield for Chrome and Chromium | GPLv3. Version 1.5.0 |
+| [VelvetGlass](https://github.com/p4inz-code/velvetglass) | A frosted custom new tab, theme builder and live privacy shield for Chrome and Chromium | GPLv3. Version 1.7.0 |
 | [Repose](https://github.com/p4inz-code/repose-vault) | An airgapped, memory-hard desktop vault with no telemetry and no network calls | GPL-3.0. Version 1.0.8 |
 | [Glint](https://github.com/p4inz-code/Glint) | A Windows tray utility for display brightness and audio volume | MIT |
 | [DownloadForge Pro](https://github.com/p4inz-code/downloadforge-pro) | A video downloader and stream recorder extension for Chromium | See the repo for terms. Version 1.3.3 |
